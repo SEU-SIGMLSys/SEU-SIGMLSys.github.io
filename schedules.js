@@ -1,5 +1,31 @@
 var upcoming_schedules = [
     {
+        "title": "SimpleMem: Efficient Lifelong Memory for LLM Agents",
+        "conf": "ICML'26",
+        "presenter": "Ziang Qin",
+        "facilitator": "Jinhan Xin, Yunpeng Xu",
+        "date": "December 07, 2026.",
+        "time": "10:30 a.m.",
+        "location": "Room ARTS1021 @ SEU & Online",
+        "links": [
+            {
+                "title": "TencentMeeting",
+                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-12-07-ICML'26-SimpleMem.pdf"
+            }
+        ],
+        "dblp": {
+            "source": "website",
+            "url": "https://proceedings.mlr.press/v306/liu26dx.html"
+        }
+    }
+]
+
+var schedules = [
+    {
         "title": "Beyond LLM Serving: Characterizing Vision-Language-Action Workloads for Embodied AI System Design",
         "conf": "ASPLOS'2027",
         "presenter": "Jinhan Xin",
@@ -11,6 +37,10 @@ var upcoming_schedules = [
             {
                 "title": "TencentMeeting",
                 "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-11-30-ASPLOS'27-Beyond_LLM_Serving.pdf"
             }
         ],
         "dblp": {
@@ -18,28 +48,6 @@ var upcoming_schedules = [
             "url": "https://arxiv.org/pdf/2610.05062"
         }
     },
-    {
-        "title": "SimpleMem: Efficient Lifelong Memory for LLM Agents",
-        "conf": "ICML'26",
-        "presenter": "Ziang Qin",
-        "facilitator": "Jinhan Xin, Yunpeng Xu",
-        "date": "November 30, 2026.",
-        "time": "10:30 a.m.",
-        "location": "Room ARTS1021 @ SEU & Online",
-        "links": [
-            {
-                "title": "TencentMeeting",
-                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
-            }
-        ],
-        "dblp": {
-            "source": "website",
-            "url": "https://proceedings.mlr.press/v306/liu26dx.html"
-        }
-    }
-]
-
-var schedules = [
     {
         "title": "Dual-level Adaptation for Multi-Object Tracking: Building Test-Time Calibration from Experience and Intuition",
         "conf": "CVPR'26",
