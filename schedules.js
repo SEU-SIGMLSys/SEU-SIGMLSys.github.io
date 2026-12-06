@@ -21,6 +21,25 @@ var upcoming_schedules = [
             "source": "website",
             "url": "https://proceedings.mlr.press/v306/liu26dx.html"
         }
+    },
+    {
+        "title": "ThunderAgent: A Fast, Simple, and Program-Aware Agentic Inference System",
+        "conf": "ICML'26",
+        "presenter": "Yunpeng Xu",
+        "facilitator": "Ziang Qin, Chuanhua Fan",
+        "date": "December 07, 2026.",
+        "time": "10:30 a.m.",
+        "location": "Room ARTS1021 @ SEU & Online",
+        "links": [
+            {
+                "title": "TencentMeeting",
+                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            }
+        ],
+        "dblp": {
+            "source": "website",
+            "url": "https://openreview.net/pdf?id=kR4iOTaAOJ"
+        }
     }
 ]
 
