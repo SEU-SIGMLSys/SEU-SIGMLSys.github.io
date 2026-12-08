@@ -3,8 +3,8 @@ var upcoming_schedules = [
         "title": "SimpleMem: Efficient Lifelong Memory for LLM Agents",
         "conf": "ICML'26",
         "presenter": "Ziang Qin",
-        "facilitator": "Jinhan Xin, Yunpeng Xu",
-        "date": "December 07, 2026.",
+        "facilitator": "Yunpeng Xu, Chuanhua Fan",
+        "date": "December 14, 2026.",
         "time": "10:30 a.m.",
         "location": "Room ARTS1021 @ SEU & Online",
         "links": [
@@ -14,7 +14,7 @@ var upcoming_schedules = [
             },
             {
                 "title": "Slides",
-                "url": "/slides/2026-12-07-ICML'26-SimpleMem.pdf"
+                "url": "/slides/2026-12-14-ICML'26-SimpleMem.pdf"
             }
         ],
         "dblp": {
@@ -22,6 +22,33 @@ var upcoming_schedules = [
             "url": "https://proceedings.mlr.press/v306/liu26dx.html"
         }
     },
+    {
+        "title": "EKKA: Automated Diagnosis of Silent Errors in LLM Inference",
+        "conf": "ICML'26",
+        "presenter": "Chuanhua Fan",
+        "facilitator": "Ziang Qin, Qingyang Song",
+        "date": "December 14, 2026.",
+        "time": "10:30 a.m.",
+        "location": "Room ARTS1021 @ SEU & Online",
+        "links": [
+            {
+                "title": "TencentMeeting",
+                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-12-14-ICML'26-EKKA.pdf"
+            }
+        ],
+        "dblp": {
+            "source": "website",
+            "url": "https://arxiv.org/abs/2606.04594"
+        }
+    }
+
+]
+
+var schedules = [
     {
         "title": "ThunderAgent: A Fast, Simple, and Program-Aware Agentic Inference System",
         "conf": "ICML'26",
@@ -34,16 +61,17 @@ var upcoming_schedules = [
             {
                 "title": "TencentMeeting",
                 "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-12-07-ICML'26-ThunderAgent.pdf"
             }
         ],
         "dblp": {
             "source": "website",
             "url": "https://openreview.net/pdf?id=kR4iOTaAOJ"
         }
-    }
-]
-
-var schedules = [
+    },
     {
         "title": "Beyond LLM Serving: Characterizing Vision-Language-Action Workloads for Embodied AI System Design",
         "conf": "ASPLOS'2027",
