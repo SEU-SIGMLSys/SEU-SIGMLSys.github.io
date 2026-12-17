@@ -3,8 +3,8 @@ var upcoming_schedules = [
         "title": "SimpleMem: Efficient Lifelong Memory for LLM Agents",
         "conf": "ICML'26",
         "presenter": "Ziang Qin",
-        "facilitator": "Yunpeng Xu, Chuanhua Fan",
-        "date": "December 14, 2026.",
+        "facilitator": "Chuanhua Fan, Qingyang Song",
+        "date": "December 28, 2026.",
         "time": "10:30 a.m.",
         "location": "Room ARTS1021 @ SEU & Online",
         "links": [
@@ -21,7 +21,10 @@ var upcoming_schedules = [
             "source": "website",
             "url": "https://proceedings.mlr.press/v306/liu26dx.html"
         }
-    },
+    }
+]
+
+var schedules = [
     {
         "title": "EKKA: Automated Diagnosis of Silent Errors in LLM Inference",
         "conf": "ICML'26",
@@ -44,11 +47,7 @@ var upcoming_schedules = [
             "source": "website",
             "url": "https://arxiv.org/abs/2606.04594"
         }
-    }
-
-]
-
-var schedules = [
+    },
     {
         "title": "ThunderAgent: A Fast, Simple, and Program-Aware Agentic Inference System",
         "conf": "ICML'26",
