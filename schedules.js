@@ -26,6 +26,236 @@ var upcoming_schedules = [
 
 var schedules = [
     {
+        "title": "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses",
+        "conf": "ICLR'27",
+        "presenter": "Kai Huang",
+        "facilitator": "Junhao Liang",
+        "date": "December 21, 2026.",
+        "time": "10:30 a.m.",
+        "location": "Room ARTS1021 @ SEU & Online",
+        "links": [
+            {
+                "title": "TencentMeeting",
+                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-12-21-ICLR'27-RRSI.pdf"
+            }
+        ],
+        "dblp": {
+            "source": "website",
+            "url": "https://arxiv.org/abs/2609.24972"
+        }
+    },
+    {
+        "title": "Large language models discover complementary heuristics for combinatorial optimization",
+        "conf": "NMI'26",
+        "presenter": "Junhao Liang",
+        "facilitator": "Yujie Chen, Kai Huang",
+        "date": "December 21, 2026.",
+        "time": "10:30 a.m.",
+        "location": "Room ARTS1021 @ SEU & Online",
+        "links": [
+            {
+                "title": "TencentMeeting",
+                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-12-21-NMI'26-LACE.pdf"
+            }
+        ],
+        "dblp": {
+            "source": "website",
+            "url": "https://www.nature.com/articles/s42256-026-01307-8"
+        }
+    },
+    {
+        "title": "OptMaster: A DAG-Based Framework for Formulation and Heuristic Discovery in Optimization",
+        "conf": "ICML'26",
+        "presenter": "Yujie Chen",
+        "facilitator": "Jinbai Ma, Junhao Liang",
+        "date": "December 21, 2026.",
+        "time": "10:30 a.m.",
+        "location": "Room ARTS1021 @ SEU & Online",
+        "links": [
+            {
+                "title": "TencentMeeting",
+                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-12-21-ICML'26-OptMaster.pdf"
+            }
+        ],
+        "dblp": {
+            "source": "website",
+            "url": "https://proceedings.mlr.press/v306/lin26i.html"
+        }
+    },
+    {
+        "title": "CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation",
+        "conf": "ICML'26",
+        "presenter": "Jinbai Ma",
+        "facilitator": "Qianheng Yu, Yujie Chen",
+        "date": "December 21, 2026.",
+        "time": "10:30 a.m.",
+        "location": "Room ARTS1021 @ SEU & Online",
+        "links": [
+            {
+                "title": "TencentMeeting",
+                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-12-21-ICML'26-CaP-X.pdf"
+            }
+        ],
+        "dblp": {
+            "source": "website",
+            "url": "https://proceedings.mlr.press/v306/fu26u.html"
+        }
+    },
+    {
+        "title": "FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU",
+        "conf": "ICML'23",
+        "presenter": "Qianheng Yu",
+        "facilitator": "Weilong Wang, Jinbai Ma",
+        "date": "December 21, 2026.",
+        "time": "10:30 a.m.",
+        "location": "Room ARTS1021 @ SEU & Online",
+        "links": [
+            {
+                "title": "TencentMeeting",
+                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-12-21-ICML'23-FlexGen.pdf"
+            }
+        ],
+        "dblp": {
+            "source": "website",
+            "url": "https://proceedings.mlr.press/v202/sheng23a.html"
+        }
+    },
+    {
+        "title": "QiMeng-MegaKernel: LLMs Optimizing LLM Inference via Automated MegaKernel Generation",
+        "conf": "NeurIPS'26",
+        "presenter": "Weilong Wang",
+        "facilitator": "Ling Xu, Qianheng Yu",
+        "date": "December 21, 2026.",
+        "time": "10:30 a.m.",
+        "location": "Room ARTS1021 @ SEU & Online",
+        "links": [
+            {
+                "title": "TencentMeeting",
+                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-12-21-NeurIPS'26-QiMeng-MegaKernel.pdf"
+            }
+        ],
+        "dblp": {
+            "source": "website",
+            "url": "https://openreview.net/forum?id=NYcBKCjBjb"
+        }
+    },
+    {
+        "title": "QuantVLA: Scale-Calibrated Post-Training Quantization for Vision-Language-Action Models",
+        "conf": "CVPR'26",
+        "presenter": "Ling Xu",
+        "facilitator": "Jiawei Liu, Weilong Wang",
+        "date": "December 21, 2026.",
+        "time": "10:30 a.m.",
+        "location": "Room ARTS1021 @ SEU & Online",
+        "links": [
+            {
+                "title": "TencentMeeting",
+                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-12-21-CVPR'26-QuantVLA.pdf"
+            }
+        ],
+        "dblp": {
+            "source": "website",
+            "url": "https://arxiv.org/abs/2602.20309"
+        }
+    },
+    {
+        "title": "KERV: Kinematic-Rectified Speculative Decoding for Embodied VLA Models",
+        "conf": "DAC'26",
+        "presenter": "Jiawei Liu",
+        "facilitator": "Qingyang Song, Ling Xu",
+        "date": "December 21, 2026.",
+        "time": "10:30 a.m.",
+        "location": "Room ARTS1021 @ SEU & Online",
+        "links": [
+            {
+                "title": "TencentMeeting",
+                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-12-21-DAC'26-KERV.pdf"
+            }
+        ],
+        "dblp": {
+            "source": "website",
+            "url": "https://arxiv.org/abs/2603.01581"
+        }
+    },
+    {
+        "title": "HybridFlow: Resource-Adaptive Subtask Routing for Efficient Edge-Cloud LLM Inference",
+        "conf": "ICML'26",
+        "presenter": "Qingyang Song",
+        "facilitator": "Botai Sun, Jiawei Liu",
+        "date": "December 21, 2026.",
+        "time": "10:30 a.m.",
+        "location": "Room ARTS1021 @ SEU & Online",
+        "links": [
+            {
+                "title": "TencentMeeting",
+                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-12-21-ICML'26-HybridFlow.pdf"
+            }
+        ],
+        "dblp": {
+            "source": "website",
+            "url": "https://proceedings.mlr.press/v306/dong26g.html"
+        }
+    },
+    {
+        "title": "VLMCache: Efficient On-Device Vision-Language Model Inference",
+        "conf": "MobiSys'26",
+        "presenter": "Botai Sun",
+        "facilitator": "Qingyang Song",
+        "date": "December 21, 2026.",
+        "time": "10:30 a.m.",
+        "location": "Room ARTS1021 @ SEU & Online",
+        "links": [
+            {
+                "title": "TencentMeeting",
+                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-12-21-MobiSys'26-VLMCache.pdf"
+            }
+        ],
+        "dblp": {
+            "source": "website",
+            "url": "https://doi.org/10.1145/3745756.3809243"
+        }
+    },
+    {
         "title": "EKKA: Automated Diagnosis of Silent Errors in LLM Inference",
         "conf": "ICML'26",
         "presenter": "Chuanhua Fan",
