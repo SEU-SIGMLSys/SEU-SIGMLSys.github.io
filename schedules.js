@@ -98,7 +98,7 @@ var schedules = [
         "title": "CaP-X: A Framework for Benchmarking and Improving Coding Agents for Robot Manipulation",
         "conf": "ICML'26",
         "presenter": "Jinbai Ma",
-        "facilitator": "Qianheng Yu, Yujie Chen",
+        "facilitator": "Peiyuan Wang, Yujie Chen",
         "date": "December 21, 2026.",
         "time": "10:30 a.m.",
         "location": "Room ARTS1021 @ SEU & Online",
@@ -118,10 +118,29 @@ var schedules = [
         }
     },
     {
+        "title": "PhysSpec: Risk-Controlled Speculative Execution for Embodied Agents",
+        "conf": "Draft'26",
+        "presenter": "Peiyuan Wang",
+        "facilitator": "Qianheng Yu, Jinbai Ma",
+        "date": "December 21, 2026.",
+        "time": "10:30 a.m.",
+        "location": "Room ARTS1021 @ SEU & Online",
+        "links": [
+            {
+                "title": "TencentMeeting",
+                "url": "https://meeting.tencent.com/dm/KNvkQuZ37UNk"
+            },
+            {
+                "title": "Slides",
+                "url": "/slides/2026-12-21-Draft'26-PhysSpec.pdf"
+            }
+        ]
+    },
+    {
         "title": "FlexGen: High-Throughput Generative Inference of Large Language Models with a Single GPU",
         "conf": "ICML'23",
         "presenter": "Qianheng Yu",
-        "facilitator": "Weilong Wang, Jinbai Ma",
+        "facilitator": "Weilong Wang, Peiyuan Wang",
         "date": "December 21, 2026.",
         "time": "10:30 a.m.",
         "location": "Room ARTS1021 @ SEU & Online",
